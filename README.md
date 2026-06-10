@@ -8,16 +8,16 @@ Overall, the Cashflow System aims to enhance financial awareness and assist user
 
 
 ## Functional Requirement  
-User is able to log in to their account.
-User is able to sign up for a new account.
-User is able to add cash flow transactions, including name, category, amount, date, and description.
-User is able to upload and scan receipts using the camera, and the system can extract text details from the receipt.
-User is able to edit and delete transactions.
-User is able to view a list of transactions.
-User is able to search, filter, and sort transactions.
-User is able to view chart summary,
-User is able to download reports by category and time period (e.g., daily, monthly).
-User is able to set a budget and show alerts when exceeding the limit.
+1. User is able to log in to their account.
+2. User is able to sign up for a new account.
+3. User is able to add cash flow transactions, including name, category, amount, date, and description.
+4. User is able to upload and scan receipts using the camera, and the system can extract text details from the receipt.
+5. User is able to edit and delete transactions.
+6. User is able to view a list of transactions.
+7. User is able to search, filter, and sort transactions.
+8. User is able to view chart summary,
+9. User is able to download reports by category and time period (e.g., daily, monthly).
+10. User is able to set a budget and show alerts when exceeding the limit.
 
 
 
